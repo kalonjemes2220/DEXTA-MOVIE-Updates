@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.5",
-  "apkUrl": "https://github.com/kalonjemes2220/DEXTA-MOVIE-Updates/releases/download/v1.0.5/DEXTA-MOVIE.apk",
-  "sha256": "bca2d8415e1d2117bbb48efc7bd2111be5eb249edddef96200cd249285215432",
+  "versionCode": 6,
+  "versionName": "1.0.6",
+  "apkUrl": "https://github.com/kalonjemes2220/DEXTA-MOVIE-Updates/releases/download/v1.0.6/DEXTA-MOVIE.apk",
+  "sha256": "edb6c3707cc43a60a5250ba1a4aa7e7c2f6567856858bb7d243ba9964fda1c4e",
   "signerSha256": "44d16d30d1610239e6e79e9139b1849e5fc68d2bddbc04856f8f0f62dcb28bc2",
-  "notes": "DEXTA MOVIE 1.0.5"
+  "notes": "DEXTA MOVIE 1.0.6"
 }
