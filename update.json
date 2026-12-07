@@ -1,10 +1,10 @@
 {
-  "versionCode": 178,
-  "versionName": "1.5.78",
+  "versionCode": 180,
+  "versionName": "1.5.80",
   "apkUrl": "https://github.com/kalonjemes2220/DEXTA-MOVIE-Updates/releases/latest/download/DEXTA-MOVIE.apk",
-  "sha256": "2841f624835f8486148c35ecdbfce64541c9139dd2ce35a08f3f762393e02744",
-  "sizeBytes": 3536735,
-  "changelog": "Enhance JSON commit process for release assets\n\nUpdated the commit process for latest.json and update.json to include a notes field for compatibility with older formats.",
-  "notes": "Enhance JSON commit process for release assets\n\nUpdated the commit process for latest.json and update.json to include a notes field for compatibility with older formats.",
+  "sha256": "f3f031a51ed12f34629ac3e13d1c87341808e6b63dad32c26bde65e3ec27f1fe",
+  "sizeBytes": 3536751,
+  "changelog": "Add files via upload",
+  "notes": "Add files via upload",
   "mandatory": false
 }
