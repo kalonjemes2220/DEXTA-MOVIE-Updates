@@ -1,9 +1,9 @@
 {
-  "versionCode": 184,
-  "versionName": "1.5.84",
+  "versionCode": 187,
+  "versionName": "1.5.87",
   "apkUrl": "https://github.com/kalonjemes2220/DEXTA-MOVIE-Updates/releases/latest/download/DEXTA-MOVIE.apk",
-  "sha256": "dbdf16e0148ada5fcad0bd0e5d14d8ced80877c29a1930267a2f7cae4b4a09e7",
-  "sizeBytes": 3538171,
+  "sha256": "c545e2df43222841f1e385c8452e750844b20abe64a79ab975422ba66bd46ba1",
+  "sizeBytes": 3546075,
   "changelog": "Add files via upload",
   "notes": "Add files via upload",
   "mandatory": false
