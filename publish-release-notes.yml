@@ -1,0 +1,93 @@
+name: Publish release notes
+
+# ===========================================================================
+# এই ফাইলটি PUBLIC "DEXTA-MOVIE-Updates" repo-তে থাকবে:
+#   .github/workflows/publish-release-notes.yml   (main branch-এ)
+#
+# কখন চলে: আপনি GitHub-এ pre-release Edit করে notes লিখে pre-release টিক তুলে
+# publish করলে ("released"), অথবা পরে latest release-এর notes edit করলে ("edited")।
+# কী করে:
+#   1. আপনার লেখা release notes update.json + latest.json-এর changelog/notes-এ বসায়
+#      এবং release-এর asset আপডেট করে।
+#   2. (শুধু প্রথম publish-এ) release-টাকে "Latest" করে - এর পর থেকেই
+#      releases/latest/download/... লিংকে নতুন APK + json যায়।
+#   3. latest.json + update.json main branch-এও commit করে (raw.githubusercontent.com এর জন্য)।
+# ===========================================================================
+
+on:
+  release:
+    types: [released, edited]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-release-notes
+  cancel-in-progress: false
+
+jobs:
+  publish-notes:
+    if: github.event.release.prerelease == false && github.event.release.draft == false
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout default branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Put the release notes into update.json / latest.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          TAG: ${{ github.event.release.tag_name }}
+          BODY: ${{ github.event.release.body }}
+          EVENT_ACTION: ${{ github.event.action }}
+        run: |
+          set -e
+          mkdir -p /tmp/rel && cd /tmp/rel
+          if ! gh release download "$TAG" --repo "$REPO" -p update.json -p latest.json --clobber; then
+            echo "Release $TAG has no update.json/latest.json (not an app build) - nothing to do."
+            echo "SKIP=true" >> "$GITHUB_ENV"
+            exit 0
+          fi
+          NOTES="$BODY"
+          if [ -z "$(printf '%s' "$NOTES" | tr -d '[:space:]')" ]; then
+            NOTES="Bug fixes and improvements."
+          fi
+          for f in update.json latest.json; do
+            jq --arg log "$NOTES" '.changelog=$log | .notes=$log' "$f" > "$f.new"
+            mv "$f.new" "$f"
+            jq -e . "$f" > /dev/null
+          done
+          gh release upload "$TAG" --repo "$REPO" --clobber update.json latest.json
+          # প্রথম publish-এ release-টাকে Latest বানাই (পরে notes edit করলে latest বদলায় না)
+          if [ "$EVENT_ACTION" = "released" ]; then
+            gh release edit "$TAG" --repo "$REPO" --latest
+          fi
+          cat update.json
+
+      - name: Commit latest.json + update.json to main (only if this is the Latest release)
+        if: env.SKIP != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          TAG: ${{ github.event.release.tag_name }}
+          BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          set -e
+          LATEST_TAG=$(gh api "repos/$REPO/releases/latest" --jq .tag_name)
+          if [ "$LATEST_TAG" != "$TAG" ]; then
+            echo "$TAG is not the Latest release ($LATEST_TAG is) - main branch left untouched."
+            exit 0
+          fi
+          cp /tmp/rel/latest.json latest.json
+          cp /tmp/rel/update.json update.json
+          if git diff --quiet -- latest.json update.json && [ -z "$(git status --porcelain latest.json update.json)" ]; then
+            echo "main already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add latest.json update.json
+          git commit --quiet -m "Release notes + manifest for $TAG"
+          git push origin HEAD:"$BRANCH"
