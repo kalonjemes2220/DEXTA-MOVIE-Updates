@@ -1,9 +1,9 @@
 {
-  "versionCode": 198,
-  "versionName": "1.6.98",
+  "versionCode": 199,
+  "versionName": "1.6.99",
   "apkUrl": "https://github.com/kalonjemes2220/DEXTA-MOVIE-Updates/releases/latest/download/DEXTA-MOVIE.apk",
-  "sha256": "b544e8f4010a2f2fb19b9320686df9a462ac4d59a724a6161dc5b5089e7971ff",
-  "sizeBytes": 3550863,
+  "sha256": "33d8de765aaf2215583354c5cc0d50f580381d05c9113227608097634417f9aa",
+  "sizeBytes": 3550731,
   "changelog": "Removed: the second (series) catalog - its API hosts no longer answer the app's requests (404 on every endpoint variant), so it was dropped and the app runs on the main catalog only. Search now returns main-catalog results.\nImproved: stronger traffic privacy - the app now trusts only the Android system certificate store, so HTTPS-interception tools (HTTP Canary, Charles, Packet Capture and similar) can no longer read the app's API requests on non-rooted phones.\nChanged: the \"Main API host\" setting was removed - the app again picks the working API host automatically with built-in fail-over. All API addresses now live in api.txt on the repository (applied at build time), no longer in the published source.\nImproved: search no longer shows CAM/placeholder posters or unrelated titles (for example \"Assassination Classroom\" no longer appears when you search \"Classroom of the Elite\").\nRemoved: the \"Join MovieBox Communities!\" and \"Invite Friends, Get FREE Premium\" promo banners from the home carousel.",
   "notes": "Removed: the second (series) catalog - its API hosts no longer answer the app's requests (404 on every endpoint variant), so it was dropped and the app runs on the main catalog only. Search now returns main-catalog results.\nImproved: stronger traffic privacy - the app now trusts only the Android system certificate store, so HTTPS-interception tools (HTTP Canary, Charles, Packet Capture and similar) can no longer read the app's API requests on non-rooted phones.\nChanged: the \"Main API host\" setting was removed - the app again picks the working API host automatically with built-in fail-over. All API addresses now live in api.txt on the repository (applied at build time), no longer in the published source.\nImproved: search no longer shows CAM/placeholder posters or unrelated titles (for example \"Assassination Classroom\" no longer appears when you search \"Classroom of the Elite\").\nRemoved: the \"Join MovieBox Communities!\" and \"Invite Friends, Get FREE Premium\" promo banners from the home carousel.",
   "mandatory": false
