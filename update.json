@@ -1,10 +1,10 @@
 {
-  "versionCode": 187,
-  "versionName": "1.5.87",
+  "versionCode": 193,
+  "versionName": "1.6.93",
   "apkUrl": "https://github.com/kalonjemes2220/DEXTA-MOVIE-Updates/releases/latest/download/DEXTA-MOVIE.apk",
-  "sha256": "c545e2df43222841f1e385c8452e750844b20abe64a79ab975422ba66bd46ba1",
-  "sizeBytes": 3546075,
-  "changelog": "Add files via upload",
-  "notes": "Add files via upload",
+  "sha256": "a116bab8cc70db7937cb68e671814bf64216a80a5072c3821a1d2a419ad64d95",
+  "sizeBytes": 3550263,
+  "changelog": "New: Solo Leveling, Classroom of the Elite and many more series - search now also shows the second (mobile-app) catalog next to the old one, all in one list.\nNew: Settings > Server > \"Main API host\" / \"Series API host\" - pick the API host yourself; Automatic stays the default and the other hosts still work as fall-back.\nImproved: search no longer shows CAM/placeholder posters or unrelated titles (for example \"Assassination Classroom\" no longer appears when you search \"Classroom of the Elite\").\nRemoved: the \"Join MovieBox Communities!\" and \"Invite Friends, Get FREE Premium\" promo banners from the home carousel.",
+  "notes": "New: Solo Leveling, Classroom of the Elite and many more series - search now also shows the second (mobile-app) catalog next to the old one, all in one list.\nNew: Settings > Server > \"Main API host\" / \"Series API host\" - pick the API host yourself; Automatic stays the default and the other hosts still work as fall-back.\nImproved: search no longer shows CAM/placeholder posters or unrelated titles (for example \"Assassination Classroom\" no longer appears when you search \"Classroom of the Elite\").\nRemoved: the \"Join MovieBox Communities!\" and \"Invite Friends, Get FREE Premium\" promo banners from the home carousel.",
   "mandatory": false
 }
