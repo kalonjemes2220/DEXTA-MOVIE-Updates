@@ -1,10 +1,10 @@
 {
-  "versionCode": 199,
-  "versionName": "1.6.99",
+  "versionCode": 200,
+  "versionName": "1.6.100",
   "apkUrl": "https://github.com/kalonjemes2220/DEXTA-MOVIE-Updates/releases/latest/download/DEXTA-MOVIE.apk",
-  "sha256": "33d8de765aaf2215583354c5cc0d50f580381d05c9113227608097634417f9aa",
-  "sizeBytes": 3550731,
-  "changelog": "Removed: the second (series) catalog - its API hosts no longer answer the app's requests (404 on every endpoint variant), so it was dropped and the app runs on the main catalog only. Search now returns main-catalog results.\nImproved: stronger traffic privacy - the app now trusts only the Android system certificate store, so HTTPS-interception tools (HTTP Canary, Charles, Packet Capture and similar) can no longer read the app's API requests on non-rooted phones.\nChanged: the \"Main API host\" setting was removed - the app again picks the working API host automatically with built-in fail-over. All API addresses now live in api.txt on the repository (applied at build time), no longer in the published source.\nImproved: search no longer shows CAM/placeholder posters or unrelated titles (for example \"Assassination Classroom\" no longer appears when you search \"Classroom of the Elite\").\nRemoved: the \"Join MovieBox Communities!\" and \"Invite Friends, Get FREE Premium\" promo banners from the home carousel.",
-  "notes": "Removed: the second (series) catalog - its API hosts no longer answer the app's requests (404 on every endpoint variant), so it was dropped and the app runs on the main catalog only. Search now returns main-catalog results.\nImproved: stronger traffic privacy - the app now trusts only the Android system certificate store, so HTTPS-interception tools (HTTP Canary, Charles, Packet Capture and similar) can no longer read the app's API requests on non-rooted phones.\nChanged: the \"Main API host\" setting was removed - the app again picks the working API host automatically with built-in fail-over. All API addresses now live in api.txt on the repository (applied at build time), no longer in the published source.\nImproved: search no longer shows CAM/placeholder posters or unrelated titles (for example \"Assassination Classroom\" no longer appears when you search \"Classroom of the Elite\").\nRemoved: the \"Join MovieBox Communities!\" and \"Invite Friends, Get FREE Premium\" promo banners from the home carousel.",
+  "sha256": "766226705a190b8a742d1ecdc22492548e4af61f8f0fef46b0d3e76ce78c460e",
+  "sizeBytes": 3550759,
+  "changelog": "We've added a new host. All the movies and series that were previously missing have now been restored.\r\n\r\nMissing titles like Solo Leveling, Classroom of the Elite, and more are now available. Go check them out!",
+  "notes": "We've added a new host. All the movies and series that were previously missing have now been restored.\r\n\r\nMissing titles like Solo Leveling, Classroom of the Elite, and more are now available. Go check them out!",
   "mandatory": false
 }
