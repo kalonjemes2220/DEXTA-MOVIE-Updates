@@ -1,10 +1,10 @@
 {
-  "versionCode": 200,
-  "versionName": "1.6.100",
+  "versionCode": 202,
+  "versionName": "1.6.102",
   "apkUrl": "https://github.com/kalonjemes2220/DEXTA-MOVIE-Updates/releases/latest/download/DEXTA-MOVIE.apk",
-  "sha256": "766226705a190b8a742d1ecdc22492548e4af61f8f0fef46b0d3e76ce78c460e",
-  "sizeBytes": 3550759,
-  "changelog": "We've added a new host. All the movies and series that were previously missing have now been restored.\r\n\r\nMissing titles like Solo Leveling, Classroom of the Elite, and more are now available. Go check them out!",
-  "notes": "We've added a new host. All the movies and series that were previously missing have now been restored.\r\n\r\nMissing titles like Solo Leveling, Classroom of the Elite, and more are now available. Go check them out!",
+  "sha256": "964678976f53b4812464006fb01d2270db80307d510959b7f863fbfc268f492a",
+  "sizeBytes": 3550747,
+  "changelog": "Season highlight fixed.",
+  "notes": "Season highlight fixed.",
   "mandatory": false
 }
