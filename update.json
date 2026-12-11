@@ -1,10 +1,10 @@
 {
-  "versionCode": 204,
-  "versionName": "1.6.104",
+  "versionCode": 206,
+  "versionName": "1.8.106",
   "apkUrl": "https://github.com/kalonjemes2220/DEXTA-MOVIE-Updates/releases/latest/download/DEXTA-MOVIE.apk",
-  "sha256": "f9e4f0aede25efd3194a980c7f960441531b10d1bfd693f25b1ae610c1535ea7",
-  "sizeBytes": 3551775,
-  "changelog": "What's new:\r\n1. Backup & Restore fixed\r\n2. Season highlight fixed.\r\n3. We've added a new host. All the movies and series that were previously missing have now been restored. Missing titles like Solo Leveling, Classroom of the Elite, and more are now available. Go check them out!",
-  "notes": "What's new:\r\n1. Backup & Restore fixed\r\n2. Season highlight fixed.\r\n3. We've added a new host. All the movies and series that were previously missing have now been restored. Missing titles like Solo Leveling, Classroom of the Elite, and more are now available. Go check them out!",
+  "sha256": "59739e513ee7e16448c384f0d03ef6c32159064628ea43cb7294e18b83c6fad6",
+  "sizeBytes": 3554927,
+  "changelog": "What's Fixed:-\r\n\r\n1. Family Mode is now smarter:- Mainstream anime like Solo Leveling, Demon Slayer, and Classroom of the Elite will no longer disappear when Family Mode is ON.\r\n- Real adult titles are now blocked better, even if they are hiding under the normal \"Anime\" category.\r\n\r\n2. Clear 18+ Badges:- Every poster now shows a red N logo on the top-right.\r\n- If a title is 18+, you will see a red 18+ badge right below the language tag on the top-left.\r\n- When Family Mode is ON, these titles are blurred and locked instead.\r\n\r\n3. New Dedicated 18+ Tab:- A separate 18+ tab for adult content, completely hidden when Family Mode is ON.\r\n\r\n4. Better Floating Player Controls:- When you minimize the player, you now get Rewind 10s, Play/Pause, and Forward 10s buttons in the floating window.",
+  "notes": "What's Fixed:-\r\n\r\n1. Family Mode is now smarter:- Mainstream anime like Solo Leveling, Demon Slayer, and Classroom of the Elite will no longer disappear when Family Mode is ON.\r\n- Real adult titles are now blocked better, even if they are hiding under the normal \"Anime\" category.\r\n\r\n2. Clear 18+ Badges:- Every poster now shows a red N logo on the top-right.\r\n- If a title is 18+, you will see a red 18+ badge right below the language tag on the top-left.\r\n- When Family Mode is ON, these titles are blurred and locked instead.\r\n\r\n3. New Dedicated 18+ Tab:- A separate 18+ tab for adult content, completely hidden when Family Mode is ON.\r\n\r\n4. Better Floating Player Controls:- When you minimize the player, you now get Rewind 10s, Play/Pause, and Forward 10s buttons in the floating window.",
   "mandatory": false
 }
