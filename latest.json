@@ -1,11 +1,11 @@
 {
-  "versionCode": 206,
-  "versionName": "1.8.106",
+  "versionCode": 216,
+  "versionName": "1.8.116",
   "apkUrl": "https://github.com/kalonjemes2220/DEXTA-MOVIE-Updates/releases/latest/download/DEXTA-MOVIE.apk",
-  "sha256": "59739e513ee7e16448c384f0d03ef6c32159064628ea43cb7294e18b83c6fad6",
-  "sizeBytes": 3554927,
-  "changelog": "What's Fixed:-\r\n\r\n1. Family Mode is now smarter:- Mainstream anime like Solo Leveling, Demon Slayer, and Classroom of the Elite will no longer disappear when Family Mode is ON.\r\n- Real adult titles are now blocked better, even if they are hiding under the normal \"Anime\" category.\r\n\r\n2. Clear 18+ Badges:- Every poster now shows a red N logo on the top-right.\r\n- If a title is 18+, you will see a red 18+ badge right below the language tag on the top-left.\r\n- When Family Mode is ON, these titles are blurred and locked instead.\r\n\r\n3. New Dedicated 18+ Tab:- A separate 18+ tab for adult content, completely hidden when Family Mode is ON.\r\n\r\n4. Better Floating Player Controls:- When you minimize the player, you now get Rewind 10s, Play/Pause, and Forward 10s buttons in the floating window.",
-  "notes": "What's Fixed:-\r\n\r\n1. Family Mode is now smarter:- Mainstream anime like Solo Leveling, Demon Slayer, and Classroom of the Elite will no longer disappear when Family Mode is ON.\r\n- Real adult titles are now blocked better, even if they are hiding under the normal \"Anime\" category.\r\n\r\n2. Clear 18+ Badges:- Every poster now shows a red N logo on the top-right.\r\n- If a title is 18+, you will see a red 18+ badge right below the language tag on the top-left.\r\n- When Family Mode is ON, these titles are blurred and locked instead.\r\n\r\n3. New Dedicated 18+ Tab:- A separate 18+ tab for adult content, completely hidden when Family Mode is ON.\r\n\r\n4. Better Floating Player Controls:- When you minimize the player, you now get Rewind 10s, Play/Pause, and Forward 10s buttons in the floating window.",
+  "sha256": "34239d5a805b8ee573651d742eba5e4b46d49352aeeff8f8735c0006ce25311d",
+  "sizeBytes": 3555191,
+  "changelog": "What's New: Removed non-streamable posters and Fixed poster fit.",
+  "notes": "What's New: Removed non-streamable posters and Fixed poster fit.",
   "mandatory": false,
-  "generatedAt": "2026-12-11T17:42:49Z"
+  "generatedAt": "2026-12-13T22:56:08Z"
 }
