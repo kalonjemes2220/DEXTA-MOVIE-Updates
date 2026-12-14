@@ -4,8 +4,8 @@
   "apkUrl": "https://github.com/kalonjemes2220/DEXTA-MOVIE-Updates/releases/latest/download/DEXTA-MOVIE.apk",
   "sha256": "122fc95697c387b09974541d52437dab8ad492a2a9aa3f91b1b6cd0782edfe7e",
   "sizeBytes": 3559087,
-  "changelog": "What's New: We're all mixing error but going to fix for some TV version is breaking the app. We are trying to fix it but can't guarantee it.",
-  "notes": "What's New: We're all mixing error but going to fix for some TV version is breaking the app. We are trying to fix it but can't guarantee it.",
+  "changelog": "We've all done error fixes but some TVs are going to break the app when going to fix for version. We are trying to fix it but can't guarantee it",
+  "notes": "We've all done error fixes but some TVs are going to break the app when going to fix for version. We are trying to fix it but can't guarantee it",
   "mandatory": false,
   "generatedAt": "2026-12-14T07:29:08Z"
 }
