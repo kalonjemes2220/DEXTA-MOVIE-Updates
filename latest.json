@@ -1,11 +1,11 @@
 {
-  "versionCode": 238,
-  "versionName": "1.8.138",
+  "versionCode": 247,
+  "versionName": "1.9.147",
   "apkUrl": "https://github.com/kalonjemes2220/DEXTA-MOVIE-Updates/releases/latest/download/DEXTA-MOVIE.apk",
-  "sha256": "8b470cc8a5104efd3ebb20eb16db92fdb6cc310c293fc64bb32373267203eb3a",
-  "sizeBytes": 3851202,
-  "changelog": "What's New in DEXTA MOVIE\r\n\r\nFixed \"Playback failed\" error\r\nBackend server problem solved\r\nVideo quality improved\r\nBetter downloads & TV controls\r\nResume, autoplay & progress bar fixed\r\nFullscreen now stays in landscape\r\nNo more auto trial / trailer / promo video",
-  "notes": "What's New in DEXTA MOVIE\r\n\r\nFixed \"Playback failed\" error\r\nBackend server problem solved\r\nVideo quality improved\r\nBetter downloads & TV controls\r\nResume, autoplay & progress bar fixed\r\nFullscreen now stays in landscape\r\nNo more auto trial / trailer / promo video",
+  "sha256": "f331b85f218f219e4b9c517caac77368110aed1b9ecb3e5653c0d22db08fb363",
+  "sizeBytes": 3874376,
+  "changelog": "What's New in DEXTA MOVIE\r\n\r\nVideo quality improved\r\nFixed pause stuck / seek problem\r\nDownload in 1080P now working",
+  "notes": "What's New in DEXTA MOVIE\r\n\r\nVideo quality improved\r\nFixed pause stuck / seek problem\r\nDownload in 1080P now working",
   "mandatory": false,
-  "generatedAt": "2026-12-24T18:10:29Z"
+  "generatedAt": "2026-12-25T10:10:19Z"
 }
