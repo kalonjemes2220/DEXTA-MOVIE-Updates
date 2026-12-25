@@ -1,11 +1,11 @@
 {
-  "versionCode": 247,
-  "versionName": "1.9.147",
+  "versionCode": 252,
+  "versionName": "1.9.152",
   "apkUrl": "https://github.com/kalonjemes2220/DEXTA-MOVIE-Updates/releases/latest/download/DEXTA-MOVIE.apk",
-  "sha256": "f331b85f218f219e4b9c517caac77368110aed1b9ecb3e5653c0d22db08fb363",
-  "sizeBytes": 3874376,
-  "changelog": "What's New in DEXTA MOVIE\r\n\r\nVideo quality improved\r\nFixed pause stuck / seek problem\r\nDownload in 1080P now working",
-  "notes": "What's New in DEXTA MOVIE\r\n\r\nVideo quality improved\r\nFixed pause stuck / seek problem\r\nDownload in 1080P now working",
+  "sha256": "dc1c10b57e83124c71776d23492d81ca745dc6d91c07aeb23d65eaad4831bc4e",
+  "sizeBytes": 2945941,
+  "changelog": "All Problem Solved.",
+  "notes": "All Problem Solved.",
   "mandatory": false,
-  "generatedAt": "2026-12-25T10:10:19Z"
+  "generatedAt": "2026-12-25T13:35:53Z"
 }
