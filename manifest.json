@@ -1,0 +1,59 @@
+[
+  {
+    "display_name": "MovieBox App",
+    "value": "movieBox",
+    "version": "2.5",
+    "icon": "",
+    "type": "global",
+    "disabled": true
+  },
+  {
+    "display_name": "MovieBox Web",
+    "value": "movieBoxWeb",
+    "version": "2.17",
+    "hasSettings": true,
+    "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/movieBoxWeb.png",
+    "type": "global",
+    "disabled": false
+  },
+  {
+    "display_name": "Castle TV",
+    "value": "castle",
+    "version": "1.2",
+    "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/castle.png",
+    "type": "global",
+    "disabled": false
+  },
+  {
+    "display_name": "DEXTA MOVIE APIs (remote control)",
+    "value": "dexta-api",
+    "version": "1.1",
+    "icon": "",
+    "type": "global",
+    "disabled": true,
+    "note": "disabled=true keeps this row hidden from Vega apps. The DEXTA MOVIE app IGNORES it and only reads the 'dexta' object below. Edit that object to monitor / switch the app's APIs and providers - no APK build needed. Bump providers.version to make installed apps re-download the dist/movieBoxWeb/*.js files.",
+    "dexta": {
+      "enabled": true,
+      "path": "/wefeed-h5api-bff",
+      "apis": [
+        { "name": "MovieBox HD (main)", "url": "https://movieboxhd.net", "disabled": false },
+        { "name": "MZFi.me", "url": "https://mzfi.me", "disabled": false },
+        { "name": "Official MovieBox", "url": "https://officialmoviebox.com", "disabled": false },
+        { "name": "TheMovieBox", "url": "https://themoviebox.xyz", "disabled": false },
+        { "name": "H5 API", "url": "https://h5-api.aoneroom.com", "disabled": false }
+      ],
+      "site": "",
+      "mobile": [],
+      "mobilePath": "/wefeed-mobile-bff",
+      "backend": "",
+      "cdn": "",
+      "providers": {
+        "enabled": true,
+        "mode": "fallback",
+        "provider": "movieBoxWeb",
+        "version": "2.17",
+        "base": ""
+      }
+    }
+  }
+]
