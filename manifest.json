@@ -17,14 +17,6 @@
     "disabled": false
   },
   {
-    "display_name": "Castle TV",
-    "value": "castle",
-    "version": "1.2",
-    "icon": "https://cdn.jsdelivr.net/gh/Zenda-Cross/vega-providers@main/assets/castle.png",
-    "type": "global",
-    "disabled": false
-  },
-  {
     "display_name": "DEXTA MOVIE APIs (remote control)",
     "value": "dexta-api",
     "version": "1.1",
